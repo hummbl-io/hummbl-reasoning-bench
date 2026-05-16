@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Large datasets (use git-lfs or external storage)
+datasets/raw/
+datasets/cache/
+
+# Wandb / mlflow
+wandb/
+mlruns/
+
+# Local experiment scratch
+_scratch/
+*.log
