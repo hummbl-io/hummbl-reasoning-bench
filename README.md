@@ -22,7 +22,7 @@ This repo tests claims about reasoning architectures (LLM-agent, energy-based, J
 
 ## Methodology discipline
 
-See `METHODOLOGY.md` for the full protocol. Summary:
+See `docs/research/METHODOLOGY.md` for the full protocol. Summary:
 
 1. **Pre-registration**: every experiment has a `docs/prereg/<date>-<slug>.md` BEFORE any run
 2. **Falsification log**: `docs/falsified/<slug>.md` when predictions miss — failures are not buried
