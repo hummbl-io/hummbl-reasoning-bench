@@ -26,3 +26,8 @@ mlruns/
 # Local experiment scratch
 _scratch/
 *.log
+
+# HUMMBL fleet
+_internal/
+_between/
+_external/
