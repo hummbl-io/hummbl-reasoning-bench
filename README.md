@@ -42,4 +42,4 @@ HUMMBL is the **governance layer over reasoning substrates**, not a substrate co
 
 ## License
 
-(TBD — operator decision; defaults to "all rights reserved" until set.)
+Apache License 2.0 — see [LICENSE](LICENSE).
