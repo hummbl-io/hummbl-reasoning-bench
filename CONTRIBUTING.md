@@ -49,7 +49,7 @@ pip install -e ".[test]"
 
 ## Conventions
 
-- **License:** Apache 2.0
+- **License:** MIT OR Apache-2.0
 - **Commit format:** Conventional Commits
 - **Branch naming:** `type/agent/short-desc`
 - **No AI attribution:** Do not add `Co-authored-by`, `Generated-by`, or equivalent AI/vendor attribution to commits.
@@ -65,4 +65,4 @@ pip install -e ".[test]"
 
 ---
 
-**License:** Apache 2.0. By contributing, you agree that your contributions will be licensed under the same license.
+**License:** MIT OR Apache-2.0. By contributing, you agree that your contributions will be licensed under the same license.
