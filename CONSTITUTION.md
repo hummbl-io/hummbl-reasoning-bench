@@ -1,6 +1,6 @@
 # CONSTITUTION.md — hummbl-reasoning-bench
 
-**Status:** v0.1
+**Status:** v0.2
 **Steward:** HUMMBL Research Institute
 **Approving human:** Reuben Bowlby
 **Standard:** HUMMBL Repo Standard v0.1
@@ -12,7 +12,7 @@
 
 - **Class:** library
 - **Visibility:** public
-- **License:** Apache-2.0
+- **License:** MIT OR Apache-2.0 (SF-036 dual license)
 
 ## 2. Scope
 
@@ -22,7 +22,7 @@ This constitution operates under the HUMMBL Repo Standard (`hummbl-io/hummbl-gov
 
 These invariants are constitutionally protected. They cannot be changed, weakened, or conditionally suspended without a constitutional amendment (Section 7), a KRINEIA receipt, and human approval.
 
-1. **Apache-2.0 license.** The license is Apache-2.0, unchanged. No proprietary license may be introduced.
+1. **Dual license (SF-036).** The license is MIT OR Apache-2.0 per standing fact SF-036, unchanged. No proprietary license may be introduced. Amended v0.1→v0.2 under §7 with operator approval 2026-12-19 (decision 1A).
 2. **Git as source of record.** Git history is the canonical record. No operator may rewrite history except via the documented `cut` operator.
 3. **Receipt integrity.** The Krineia chain (`_receipts/krineia/primary.jsonl`) is append-only and SHA-256-chained. No operator may rewrite history except via the documented `cut` operator.
 4. **No secrets in code.** All credentials must be provided via environment variables or approved secret managers. Committing secrets is a constitutional violation.
